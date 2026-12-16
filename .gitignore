@@ -1,0 +1,20 @@
+# Кэш и временные файлы Altium Designer
+__Previews/
+History/
+Project Logs for */
+Project Outputs for */
+
+# Файлы предварительного просмотра
+*.SchDocPreview
+*.PcbDocPreview
+*.PcbLibPreview
+*.SchLibPreview
+
+# Файлы резервных копий
+*.~*
+
+# Файлы блокировки базы данных
+*.ldb
+
+# Структура проекта (может быть пересоздана)
+*.PrjPcbStructure
